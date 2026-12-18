@@ -1,0 +1,8 @@
+OK Renderers: 89
+OK Walk: (0.00, 0.00, -2.03)
+OK Run to log, blocked: (0.00, 0.00, 2.53)
+OK Jump and land: 0,5299222 (0.00, 0.00, 6.26)
+OK Crate: (-3.50, 1.02, -5.78)
+OK Van roof: (-3.50, 2.21, -4.35)
+OK Fall and land: (-3.50, 0.00, 5.59)
+OK Porch: (11.00, 0.44, 21.19)
